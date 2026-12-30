@@ -1,0 +1,26 @@
+flag,spectrum,observed_nm,ritz_nm,A_s-1,E_lower_cm-1,E_upper_cm-1,term_lower,J_lower,g_lower,term_upper,J_upper,g_upper,type,line_ref
+"forbidden J change, not labelled",Al II,331.4756,331.4761,,95549.42,125708.828,3D,3,7,3P*,1,3,,L3515
+"forbidden J change, not labelled",Al II,331.5516,331.5506,,95550.51,125703.14,3D,2,5,3P*,0,1,,L3515
+"forbidden J change, not labelled",Al II,358.6708,358.6697,,95550.51,123423.36,3D,2,5,3F*,4,9,,L3515
+"forbidden J change, not labelled",Al II,358.6811,358.6817,,95551.44,123423.36,3D,1,3,3F*,4,9,,L3515
+"forbidden J change, not labelled",Al II,399.6182,399.6194,,121484.252,146500.99,3D,1,3,3F*,3,7,,L3471
+"forbidden J change, not labelled",Al II,422.6918,422.6891,,121483.92,145135.31,3D,2,5,3F*,4,9,,L3515
+"forbidden J change, not labelled",Al II,422.7545,422.7554,,121484.252,145131.93,3D,1,3,3F*,3,7,,L3515
+"forbidden J change, not labelled",Ce I,517.455,517.4585+,,7853.119,27172.959,*,1,3,,3,7,,L3475
+"forbidden J change, not labelled",Ce I,613.903,613.9087+,,10774.605,27059.164,*,3,7,,5,11,,L3475
+"forbidden J change, not labelled",Ce I,639.516,639.5130+,,10249.014,25881.592,5D*,0,1,,2,5,,L3475
+"forbidden J change, not labelled",Ce I,643.007,643.0104+,,13219.389,28766.939,3H*?,6,13,,4,9,,L3475
+"forbidden J change, not labelled",Ce I,752.768,752.7629+,,11131.710,24412.448,*,3,7,,5,11,,L3475
+"forbidden J change, not labelled",Co II,232.55150,232.551437,,73144.338,116132.380,x 3P*,1,3,3F,3,7,,L9429c118
+"forbidden J change, not labelled",Ga I,186.0,186*,,0.000,53800,2P*,1/2,2,2D,5/2,6,,L12180
+"forbidden J change, not labelled",Mg I,,457.52920,5.8e-04,0.000,21850.405,1S,0,1,3P*,0,1,,
+"forbidden J change, not labelled",Mn II,580.762,580.764,,99899.156,117113.08,7D,4,9,7F*,6,13,,L562
+"forbidden J change, not labelled",Mn II,716.650,716.6567,,99890.691,113840.528,7D,1,3,7F*,3,7,,L562
+"forbidden J change, not labelled",Na II,150.6407,150.6408,,297248.82,363631.9,3D,3,7,2[3/2]*,1,3,,L914
+"forbidden J change, not labelled",Nd I,468.345,468.35016+,5.2e+07,0.000,21345.572,5I,4,9,*,6,13,,L3475
+"forbidden J change, not labelled",Si I,,411.59638,,15394.370,39683.163,1S,0,1,3P*,0,1,,
+"forbidden J change, not labelled",W I,380.1026,380.1035,,25983.60,52284.76,5F*,1,3,,3,7,,L153
+"forbidden J change, not labelled",W I,749.796,749.798,,33291.80,46625.05,1I,6,13,*,4,9,,L153
+g differs from 2J+1,I II,571.053,571.053,,96650.55,114157.21,3D*,3,7,1F,3,5,,L7360
+g differs from 2J+1,I II,607.498,607.498,,97700.81,114157.21,1D*,2,5,1F,3,5,,L7360
+g differs from 2J+1,Pb II,607.574,607.574+,,92515.24,108969.58,2F*,7/2,8,2G,9/2,18,,L2579

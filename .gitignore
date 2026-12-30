@@ -1,0 +1,12 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!code/*.sh
+!results/
+!results/*.csv
+!results/*.png
+!notice_to_nist.md

@@ -1,0 +1,4 @@
+# baixa as linhas do NIST ASD, uma especie por vez, com pausa
+SYM="H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U"
+for st in I II III; do for s in $SYM; do o=dados/${s}_$st.tsv; [ -s $o ] && continue
+curl -s -m 90 "https://physics.nist.gov/cgi-bin/ASD/lines1.pl?spectra=$s+$st&limits_type=0&low_w=&upp_w=&unit=1&submit=Retrieve+Data&de=0&format=3&line_out=0&remove_js=on&en_unit=0&output=0&bibrefs=1&page_size=15&show_obs_wl=1&show_calc_wl=1&unc_out=1&order_out=0&max_low_enrg=&show_av=2&max_upp_enrg=&tsb_value=0&min_str=&A_out=0&intens_out=on&max_str=&allowed_out=1&forbid_out=1&min_accur=&min_intens=&conf_out=on&term_out=on&enrg_out=on&J_out=on&g_out=on" -o $o; echo "$s $st $(wc -l < $o)" >> baixa.log; sleep 1.5; done; done; echo FIM >> baixa.log

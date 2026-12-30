@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Atomic data check: wrong statistical weights of neutral sulfur in NIST ASD 5.12"
+message: "If you use this work, please cite this repository and the NIST Atomic Spectra Database."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/atomic-data-check"
+license: MIT
+date-released: 2026-12-30
