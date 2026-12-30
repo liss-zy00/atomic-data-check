@@ -22,6 +22,8 @@ must always hold.
 - **What is still right:** the f and log(gf) values follow 2J + 1 in the 159 lines tested (700–1100 nm).
 - **Who should check:** anyone who took g or the partition function of S I from ASD 5.12, for example for Boltzmann or Saha
   calculations. The abundance or density error can reach ~20 %, depending on how g enters.
+- **Where it has spread:** one public dataset stored the wrong weights, and at least two programs download them on demand:
+  [`results/who_is_affected.md`](results/who_is_affected.md).
 
 **2. Neodymium (Nd I) 468.345 nm is probably assigned to the wrong level.** ASD links J = 4 to J = 6 with A = 5.2 × 10⁷ s⁻¹, as an
 ordinary allowed line. An electric dipole cannot change J by 2. A neighbouring level fits better:
@@ -43,6 +45,7 @@ Some may be real lines enabled by external fields, so they are listed as questio
 | You want | Go to |
 |---|---|
 | Correct weights for sulfur | [`results/sulfur_levels.csv`](results/sulfur_levels.csv) |
+| Software and data that use these weights | [`results/who_is_affected.md`](results/who_is_affected.md) |
 | Other lines worth a look | [`results/flagged_lines.csv`](results/flagged_lines.csv) |
 | The message to NIST | [`notice_to_nist.md`](notice_to_nist.md) |
 
