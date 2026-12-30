@@ -10,3 +10,4 @@
 !results/*.csv
 !results/*.png
 !notice_to_nist.md
+!results/*.md
