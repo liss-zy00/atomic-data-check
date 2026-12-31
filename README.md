@@ -47,7 +47,6 @@ Some may be real lines enabled by external fields, so they are listed as questio
 | Correct weights for sulfur | [`results/sulfur_levels.csv`](results/sulfur_levels.csv) |
 | Software and data that use these weights | [`results/who_is_affected.md`](results/who_is_affected.md) |
 | Other lines worth a look | [`results/flagged_lines.csv`](results/flagged_lines.csv) |
-| The message to NIST | [`notice_to_nist.md`](notice_to_nist.md) |
 
 ## Reproduce
 
