@@ -63,6 +63,7 @@ Python 3, numpy, pandas. Code comments are in Portuguese.
 
 - Independent work, not peer reviewed. Reported to NIST; not yet confirmed.
 - Only the first three stages of each element (I, II, III) were checked, and only lines that list J, g or parity.
+- A second test (`code/rydberg_series.py`) fits 505 series of energy levels in 65 species and looks for levels out of line. It flags 22. The ones we checked have a known cause, a nearby level of another series that pushes them, so none is reported as an error.
 - The 28 "E2" lines of In II between levels of opposite parity are **not** errors: they are enabled by an electric field
   ([Kramida 2013](https://doi.org/10.6028/jres.118.004), Sec. 2.3).
 
